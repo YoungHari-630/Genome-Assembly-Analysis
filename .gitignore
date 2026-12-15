@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local benchmark work directories
+/runs/
+/published_runs/
+/coverage_run/

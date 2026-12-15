@@ -1,0 +1,10 @@
+read_count,candidate_orders,method,status,timeout_s,process_elapsed_ms,ms,kib,exact,contigs,longest_bp
+9,362880,Exhaustive,ok,5,279.00729997782037,91.0898,,1,1,80
+9,362880,Greedy,ok,,,0.0827,,1,1,80
+9,362880,DBG,ok,,,0.1088,,1,1,80
+10,3628800,Exhaustive,ok,5,1155.5640999577008,1004.7935,,1,1,88
+10,3628800,Greedy,ok,,,0.0768,,1,1,88
+10,3628800,DBG,ok,,,0.1058,,1,1,88
+11,39916800,Exhaustive,timeout,5,5028.182399983052,,,,,
+11,39916800,Greedy,ok,,,0.0784,,1,1,96
+11,39916800,DBG,ok,,,0.0968,,1,1,96

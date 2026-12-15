@@ -1,0 +1,5 @@
+method,failed_k,exit_code,count,pdf_pages
+SPAdes fixed k=55,55,21,16,32
+SPAdes multi-k,21,21,3,32
+SPAdes multi-k,33,21,1,32
+SPAdes multi-k,55,21,12,32

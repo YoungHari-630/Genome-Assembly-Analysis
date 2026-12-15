@@ -1,0 +1,7 @@
+dna_bp,read_count,method,ms,peak_kib,exact_count,pdf_pages
+120,8,Greedy,4.225,0.8,1,33
+120,8,DBG,1.733,72.9,1,33
+240,18,Greedy,55.167,1.3,1,33
+240,18,DBG,2.447,123.5,1,33
+480,38,Greedy,500.792,2.8,1,33
+480,38,DBG,3.36,296.6,1,33

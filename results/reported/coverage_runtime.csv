@@ -1,0 +1,3 @@
+method,matched_inputs,mean_ms,pdf_pages
+SPAdes fixed k=55,59,564,21
+SPAdes multi-k,59,1190,21
